@@ -23,5 +23,9 @@ namespace TeorieC2c261215
         {
             return 25;
         }
+        static int Metoda3()
+        {
+            return 35;
+        }
     }
 }
