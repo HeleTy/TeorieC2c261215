@@ -10,12 +10,18 @@ namespace TeorieC2c261215
             Debug.WriteLine("pomocny");
             Trace.WriteLine("trace");
             Console.WriteLine( Metoda1());
+            Console.WriteLine(Metoda2());
             Console.ReadKey();
         }
 
         static int Metoda1()
         {
             return 15;
+        }
+
+        static int Metoda2()
+        {
+            return 25;
         }
     }
 }
